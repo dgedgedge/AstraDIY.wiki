@@ -1,5 +1,5 @@
 # What is AstraSuite
-# Building the Boards
-# Assembling the boards
-# [Release Notes](./ReleaseNotes):
-# The resulting devices:
+# [Building the Boards](BuildinTheBoards)
+# [Assembling the boards](AssemblingTheBoards)
+# [Release Notes](./ReleaseNotes)
+# [Software UserManual](SoftwareUserManual)
