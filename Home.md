@@ -1,7 +1,5 @@
-# What is AstraSuite:
+# What is AstraSuite
+# Building the Boards
+# Assembling the boards
+# [Release Notes](./ReleaseNotes):
 # The resulting devices:
-## AstrAlim
-* [Release Notes](AstrAlimReleaseNotes)
-## AstrOnStep
-* [Release Notes](AstrOnStepReleaseNotes)
-# The functions:
