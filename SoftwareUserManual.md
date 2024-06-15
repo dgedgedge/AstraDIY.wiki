@@ -4,3 +4,7 @@ If you plan to use a Teensy on the AstrOnStep board, you need :
 * [Software under GIT.](https://github.com/hjd1964/OnStepX/tree/main)
 
 In the process you need to build a config file. As AstrOnStep is build on the basis of [MiniPCB2](https://onstep.groups.io/g/main/wiki/8768) you will need the [MiniPCB2](https://onstep.groups.io/g/main/wiki/8768) config file.
+
+
+# Configuring kstars (tty sur /dev/ttyAMA3)
+![image](https://github.com/dgedgedge/AstraSuite/assets/17098018/266bac22-9853-4450-81d9-93a74390e3a0)
