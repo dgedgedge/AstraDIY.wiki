@@ -12,3 +12,8 @@ In the process you need to build a config file. As AstrOnStep is build on the ba
 
 # Motor drivers :
 https://onstep.groups.io/g/main/wiki/4464
+
+
+## For using the TMC2209 (On RA+DEC) add to your Arduino Ide the 2209 Lib :
+https://github.com/hjd1964/TMC2209
+![image](https://github.com/dgedgedge/AstraSuite/assets/17098018/7fb3e8ad-41dc-4b53-bf06-887eb72fa091)
