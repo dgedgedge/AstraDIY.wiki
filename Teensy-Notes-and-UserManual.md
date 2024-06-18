@@ -17,9 +17,13 @@ https://onstep.groups.io/g/main/wiki/4464
 ## For using the TMC2209 (On RA+DEC) add to your Arduino Ide the 2209 Lib :
 https://github.com/hjd1964/TMC2209
 
-`cd ~`
-`git clone https://github.com/hjd1964`
-`zip -r TMC2209.zip TMC2209/`
+
+```
+cd ~
+git clone https://github.com/hjd1964
+zip -r TMC2209.zip TMC2209/
+```
+
 
 Then add the TMC2209.zip as an Arduino Librairie.
  
