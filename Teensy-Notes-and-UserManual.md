@@ -37,7 +37,7 @@ In this example only consider the capacity to make the stepper motor to move wit
 ### Mount Driver is LX200 Onstep
 ![image](https://github.com/dgedgedge/AstraSuite/assets/17098018/46aab7de-55e0-454f-9755-98f4130683c5)
 
-### (tty sur /dev/ttyAMA3)
+### Link in Indi Driver (tty sur /dev/ttyAMA3):
 ![image](https://github.com/dgedgedge/AstraSuite/assets/17098018/266bac22-9853-4450-81d9-93a74390e3a0)
 
 
