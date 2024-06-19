@@ -1,0 +1,1 @@
+[PinOut](https://pinout.xyz/pinout/wiringpi)
