@@ -19,7 +19,7 @@ An example using the TMC2209 driver is provided with the file [ExampleTCM2209_Co
 In this example only consider the capacity to make the stepper motor to move with orders coming from the kstars., you still have to change the mecanical aspects of your setup like STEPS_PER_DEGREE.
 
 
-# Configuring kstars (tty sur /dev/ttyAMA3)
+## Configuring kstars (tty sur /dev/ttyAMA3)
 ![image](https://github.com/dgedgedge/AstraSuite/assets/17098018/266bac22-9853-4450-81d9-93a74390e3a0)
 
 
