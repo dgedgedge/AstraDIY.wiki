@@ -15,6 +15,20 @@ To select this option you shall put a [Teensy 4.0](https://www.pjrc.com/store/te
 ## [Teensy 4.0](https://www.pjrc.com/store/teensy40.html) configuration:
 In the process you need to build a config file. As AstrOnStep is build on the basis of [MiniPCB2](https://onstep.groups.io/g/main/wiki/8768) you will need to configure the [Config File](https://github.com/hjd1964/OnStep/blob/release-4.24/Config.h) for [MiniPCB2](https://onstep.groups.io/g/main/wiki/8768).
 
+* The PCB Layout :
+
+```
+// PINMAP ------------------------------------------------- see https://onstep.groups.io/g/main/wiki/Configuration_Controller#PINMAP
+#define PINMAP                        MiniPCB2 //    OFF, Choose from: MiniPCB, MiniPCB2, MaxPCB2, MaxESP3, CNC3, STM32Blue,      <-Req'd
+//         MaxSTM3, FYSETC_S6_2, etc.  Other boards and more info. in ~/src/Constants.h
+```
+
+* The SerialLink to communicate with the Raspberry : 
+
+```
+#define SERIAL_B_BAUD_DEFAULT        9600 //   9600, n. Baud rate as above. See (src/pinmaps/) for Serial port assignments.   Infreq
+```
+
 An example using the TMC2209 driver is provided with the file [ExampleTCM2209_Config.h](https://github.com/dgedgedge/AstraSuite/blob/1bef4c86fcc7ff477816e048390975997e956424/Software/teensy/ExampleTCM2209_Config.h).
 In this example only consider the capacity to make the stepper motor to move with orders coming from the kstars., you still have to change the mecanical aspects of your setup like STEPS_PER_DEGREE.
 
