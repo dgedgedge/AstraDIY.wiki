@@ -3,10 +3,11 @@ The AstrOnStep is (for the RA/DEC) a fork of [miniPcb2](https://oshwlab.com/hdut
 To select this option you shall put a [Teensy 4.0](https://www.pjrc.com/store/teensy40.html) computer on the board, and the switches under the teensy (DRV1 to PI and DRV2 to PI) shall be set to OFF.
 The reference [Teensy 4.0](https://www.pjrc.com/store/teensy40.html) software is the [OnStepX](https://github.com/hjd1964/OnStepX/tree/main) software with a Config.h file configurred for the [miniPcb](https://oshwlab.com/hdutton/minipcb2) board.
 
+Below some notes to configure/build the software in the OnStep configuration.
+
 If you plan to use a Teensy on the AstrOnStep board, you need : 
 * [Onstep User manual](https://onstep.groups.io/g/main/wiki/32776).
 * [Software under GIT.](https://github.com/hjd1964/OnStepX/tree/main)
-
 
 
 In the process you need to build a config file. As AstrOnStep is build on the basis of [MiniPCB2](https://onstep.groups.io/g/main/wiki/8768) you will need the [MiniPCB2](https://onstep.groups.io/g/main/wiki/8768) config file.
