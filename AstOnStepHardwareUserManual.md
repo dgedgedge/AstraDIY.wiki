@@ -11,6 +11,7 @@
 
 Possible configurations :
 1. Driver 3 is completely controlled by the Raspsberry, and Driver 1 cannot Be Used by the PI : 
+![20240707_231305](https://github.com/dgedgedge/AstraSuite/assets/17098018/6a34374b-58a9-491a-8852-bc4a118b4094)
 
    * Raspberry Pin Allocation : 
 
