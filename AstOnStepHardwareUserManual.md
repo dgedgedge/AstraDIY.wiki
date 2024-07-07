@@ -14,6 +14,10 @@ Possible configurations :
 
    * Raspberry Dip Switch Configuration : 
 
+      * swpi3 (all to **On**)
+      * swpi1 (all to **Off**)
+      * swpi2 (all to **On**)
+
 ![20240707_231305](https://github.com/dgedgedge/AstraSuite/assets/17098018/6a34374b-58a9-491a-8852-bc4a118b4094)
 
    * Raspberry Pin Allocation : 
@@ -41,6 +45,11 @@ Possible configurations :
 2. Driver 3 is configured for microstepping via dipSwitch and Driver 1 may be used by Raspberry :
 
    * Raspberry Dip Switch Configuration : 
+
+      * swpi3 (all to **Off**)
+      * swpi1 (all to **On**)
+      * swpi2 (all to On)
+
 ![20240707_233638](https://github.com/dgedgedge/AstraSuite/assets/17098018/098e1f98-1457-4e76-9676-27602a83d9a4)
 
 
