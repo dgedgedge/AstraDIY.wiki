@@ -16,7 +16,7 @@ Possible configurations :
 
       * swpi3 (all to **On**)
       * swpi1 (all to **Off**)
-      * swpi2 (all to **On**)
+      * swpi2 (all to On)
 
 ![20240707_231305](https://github.com/dgedgedge/AstraSuite/assets/17098018/6a34374b-58a9-491a-8852-bc4a118b4094)
 
