@@ -41,6 +41,7 @@ Possible configurations :
 2. Driver 3 is configured for microstepping via dipSwitch and Driver 1 may be used by Raspberry :
 
    * Raspberry Dip Switch Configuration : 
+![20240707_233638](https://github.com/dgedgedge/AstraSuite/assets/17098018/098e1f98-1457-4e76-9676-27602a83d9a4)
 
 
    * Raspberry Pin Allocation : 
