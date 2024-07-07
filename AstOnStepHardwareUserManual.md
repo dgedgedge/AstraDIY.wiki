@@ -11,6 +11,9 @@
 
 Possible configurations :
 1. Driver 3 is completely controlled by the Raspsberry, and Driver 1 cannot Be Used by the PI : 
+
+   * Raspberry Dip Switch Configuration : 
+
 ![20240707_231305](https://github.com/dgedgedge/AstraSuite/assets/17098018/6a34374b-58a9-491a-8852-bc4a118b4094)
 
    * Raspberry Pin Allocation : 
@@ -36,5 +39,35 @@ Possible configurations :
 
 
 2. Driver 3 is configured for microstepping via dipSwitch and Driver 1 may be used by Raspberry :
+
+   * Raspberry Dip Switch Configuration : 
+
+
+   * Raspberry Pin Allocation : 
+
+| Driver 1 |||
+|---|---|---|
+| Fonction      | Header Pin | Gpio |
+| Sleep / Reset |      29    |   5  |
+| Dir           |      23    |  11  |
+| Step          |      26    |   7  |
+
+
+
+| Driver 2 |||
+|---|---|---|
+| Fonction | Header Pin | Gpio |
+| Sleep / Reset |      36    |  16  | 
+| Dir           |      31    |   6  | 
+| Step          |      35    |  19  |
+
+
+| Driver 3 |||
+|---|---|---|
+| Fonction      | Header Pin | Gpio |
+| Sleep / Reset |      16    |  23  | 
+| Dir           |      19    |  10  | 
+| Step          |      18    |  24  |
+
 
 # Configuration With A TeenSy
