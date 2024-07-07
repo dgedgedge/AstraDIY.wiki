@@ -17,8 +17,8 @@ Possible configurations :
       * swpi3 (all to **On**)
       * swpi1 (all to **Off**)
       * swpi2 (all to On)
-
-![20240707_231305](https://github.com/dgedgedge/AstraSuite/assets/17098018/6a34374b-58a9-491a-8852-bc4a118b4094)
+      * **Switch under the Driver 3 shall be off.**
+![20240707_231305](https://github.com/dgedgedge/AstraSuite/assets/17098018/ea06b7a3-6e12-4c51-b0a0-11c59ec8f839)
 
    * Raspberry Pin Allocation : 
 
