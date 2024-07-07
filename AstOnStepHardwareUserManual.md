@@ -39,9 +39,10 @@ Possible configurations :
 | Focus 3 M1    |      26    |   7  |
 | Focus 3 M2    |      29    |   5  |
 
-   * Sw Drivers: 
-      * Astroberry Kstars Indi Focuser driver may be used with previous configuration.
-      * A release of AstroBerry modified for AstraSuite is included. 
+   * Existing Software Drivers: 
+      * Motor 3 May be used as focusser with : 
+         * Astroberry Kstars Indi Focuser driver may be used with previous configuration.
+         * A release of AstroBerry modified for AstraSuite is included. 
 
 2. Driver 3 is configured for micro-stepping via dip-Switch and Driver 1 may be used by Raspberry :
 
@@ -83,3 +84,11 @@ Possible configurations :
 
 
 # Configuration With A TeenSy
+   * Micro-stepping : 
+      * **Switch under the Driver 1 and Driver 2 shall be off.** (As it is managed by TeenSy)
+      * **Switch under the Driver 3 shall be off.** (As it is managed by PI (swpi3)
+   * Dip Switch : 
+      * swpi3 (all to On)
+      * swpi1 **shall be set to Off**
+      * swpi2 **shall be set to Off**
+![20240708_000316](https://github.com/dgedgedge/AstraSuite/assets/17098018/a7754adf-c134-466e-a745-0cb32bc85bd1)
