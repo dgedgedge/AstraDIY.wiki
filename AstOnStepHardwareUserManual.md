@@ -43,7 +43,9 @@ Possible configurations :
 | Focus 3 M1    |      26    |   7  |
 | Focus 3 M2    |      29    |   5  |
 
-
+   * Sw Drivers: 
+      * Astroberry Kstars Indi Focuser driver may be used with previous configuration.
+      * A release of AstroBerry modified for AstraSuite is included. 
 
 2. Driver 3 is configured for micro-stepping via dip-Switch and Driver 1 may be used by Raspberry :
 
