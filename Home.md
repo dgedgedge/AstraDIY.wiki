@@ -2,6 +2,6 @@
 # [Building the Boards](BuildinTheBoards)
 # [Assembling the boards](AssemblingTheBoards)
 # [Release Notes](./ReleaseNotes)
-# [AstrOnStep ConfigurationManual](AstrOnStepHardwareUserManual)
-# [AstrAlim ConfigurationManual](AstrAlimHardwareUserManual)
+# [AstrOnStep Hardware ConfigurationManual](AstrOnStepHardwareUserManual)
+# [AstrAlim ConfigurationManual](AstrAlimHardwareConfigurationManual)
 # [Software UserManual](SoftwareUserManual)
