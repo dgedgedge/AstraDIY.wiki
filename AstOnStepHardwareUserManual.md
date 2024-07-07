@@ -22,6 +22,7 @@ Possible configurations :
 ![20240707_231305](https://github.com/dgedgedge/AstraSuite/assets/17098018/a3c33e14-291c-4868-9e99-5009ced33df0)
 
    * Raspberry Pin Allocation : 
+
 | Driver 2 |||
 |---|---|---|
 | Fonction | Header Pin | Gpio |
