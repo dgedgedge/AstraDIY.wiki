@@ -10,7 +10,7 @@
 # Configuration Without a TeenSy
 
 Possible configurations :
-1. Driver 3 is completely controlled by the Raspsberry, and Driver 1 cannot Be Used by the PI : 
+## Driver 3 is completely controlled by the Raspsberry, and Driver 1 cannot Be Used by the PI : 
    * Micro-stepping : 
       * **Switch under the Driver 3 shall be off.**
       * Micro-Stepping for other drivers are set through the dipswitch under the driver.
@@ -44,7 +44,7 @@ Possible configurations :
          * Astroberry Kstars Indi Focuser driver may be used with previous configuration.
          * A release of AstroBerry modified for AstraSuite is included. 
 
-2. Driver 3 is configured for micro-stepping via dip-Switch and Driver 1 may be used by Raspberry :
+## Driver 3 is configured for micro-stepping via dip-Switch and Driver 1 may be used by Raspberry :
 
    * Micro-stepping : 
       * Micro-Stepping for all drivers are set through the dip-Switch under the driver.
