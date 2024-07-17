@@ -1,4 +1,4 @@
-# What is AstraSuite
+# What is AstraDIY
 # [Building the Boards](BuildinTheBoards)
 # [Assembling the boards](AssemblingTheBoards)
 # [Release Notes](./ReleaseNotes)
