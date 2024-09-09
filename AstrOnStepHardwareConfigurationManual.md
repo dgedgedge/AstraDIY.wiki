@@ -1,4 +1,4 @@
-# Common part (If pluged the Driver 4 can allways be driver by the PI) : 
+# Common part (If pluged the Driver 4 can allways be driven by the PI) : 
 
 | Driver 4 |||
 |---|---|---|
