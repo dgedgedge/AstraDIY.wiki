@@ -2,4 +2,4 @@
 
 # [AstOnStep](https://oshwlab.com/pololamag/astronstep)
 
-**Note:** Linked project for AstrOnStep : [Basis fot the RA/DEC motor](https://oshwlab.com/hdutton/minipcb2)
+**Note:** Linked project for AstrOnStep : [Basis for the RA/DEC motor](https://oshwlab.com/hdutton/minipcb2)
