@@ -1,4 +1,4 @@
-# What is AstraDIY
+# [What is AstraDIY](WhatIsAstraDIY)
 # [Building the Boards](BuildinTheBoards)
 # [Assembling the boards](AssemblingTheBoards)
 # [Release Notes](./ReleaseNotes)
