@@ -12,6 +12,6 @@
    * Ina ref was changed, and badly connected => it shall INA shall be removed.
    * The GPS connector was turned but the hole for mechanics was not moved => it is not correctly centered.
    * Power transmission to AstrOnStep is correct.
-# AstrAlim V1.2
+# AstrAlim V1.2 TBD.
 ## PCB
 ## Issues:
