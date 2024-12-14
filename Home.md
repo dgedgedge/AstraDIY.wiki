@@ -3,5 +3,6 @@
 # [Assembling the boards](AssemblingTheBoards)
 # [Release Notes](./ReleaseNotes)
 # [AstrOnStep Hardware ConfigurationManual](AstrOnStepHardwareConfigurationManual)
-# [AstrAlim Hadrware ConfigurationManual](AstrAlimHardwareConfigurationManual)
+# [AstrAlim Hardware ConfigurationManual](AstrAlimHardwareConfigurationManual)
+# [TeenAstro-Redux Configuration](TeenAstroReduxConfiguration)
 # [Software UserManual](SoftwareUserManual)
